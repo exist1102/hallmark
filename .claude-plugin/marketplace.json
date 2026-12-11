@@ -10,10 +10,10 @@
   "plugins": [
     {
       "name": "hallmark",
-      "source": "./skills",
+      "source": "./",
       "strict": false,
       "skills": [
-        "./hallmark"
+        "./skills/hallmark"
       ],
       "description": "A design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated. Powered by Together AI.",
       "version": "2.0.0",
